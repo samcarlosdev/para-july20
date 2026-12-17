@@ -31,6 +31,7 @@ https://samcarlosdev.github.io/para-july20/
 - Protegido o cálculo da barra de progresso quando não há rolagem.
 - Revisados os textos de abertura, capítulos, memórias e 20 motivos para ficarem mais próximos do tom informal e carinhoso do Sam.
 - A carta original de 25/11/2026 foi preservada sem reescrita.
+- A memória do Dr. Stein foi mantida com um tom mais sério e possessivo, expressando o ciúme do Sam sem transformar o trecho em brincadeira.
 
 ## Validação executada
 
@@ -50,3 +51,5 @@ Atualização de 17/12/2026: galeria ampliada para 40 fotos. Foram adicionadas 2
 
 - Corrigida uma vírgula ausente entre duas entradas consecutivas do array da galeria, que causava erro em tempo de execução ao inicializar as miniaturas.
 - Conferida a correspondência entre as 40 entradas da galeria e os 40 arquivos WebP.
+
+- O motivo sobre criatividade foi atualizado para mencionar as maquiagens, as histórias compartilhadas e os personagens criados pelo casal.
