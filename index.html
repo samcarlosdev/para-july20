@@ -1,82 +1,123 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#10152c" />
-  <meta name="description" content="Um pequeno universo, preparado com carinho para July." />
-  <meta name="robots" content="noindex, nofollow, noarchive" />
-  <title>Para July, com amor ♡</title>
-  <style>
-    :root { color-scheme: dark; --ink:#f5f3ff; --muted:#cac5e8; --night:#10152c; --blue:#9bd1fc; --violet:#c3a5ff; }
-    * { box-sizing:border-box; }
-    html { min-height:100%; }
-    body { margin:0; min-height:100svh; font-family:Georgia, 'Times New Roman', serif; color:var(--ink); background: radial-gradient(ellipse at 53% 18%,#303866 0%,#1b234a 32%,#10152c 73%,#0b1125 100%); overflow-x:hidden; }
-    .sky { position:fixed; inset:0; pointer-events:none; overflow:hidden; }
-    .sky::after { content:''; position:absolute; inset:0; background:linear-gradient(0deg,rgba(9,13,32,.45),transparent 48%); }
-    .star { position:absolute; width:3px; height:3px; border-radius:50%; background:#fff9e4; box-shadow:0 0 9px 2px rgba(223,216,255,.25); animation:twinkle var(--duration,4s) ease-in-out infinite alternate; animation-delay:var(--delay,0s); opacity:.55; }
-    .star.big { width:5px;height:5px; background:#ffe7a8; }
-    @keyframes twinkle { from { opacity:.24; transform:scale(.7); } to { opacity:1; transform:scale(1.28); } }
-    main { position:relative; z-index:1; min-height:100svh; display:grid; place-items:center; padding:48px 20px 28px; }
-    .content { width:min(100%,640px); text-align:center; animation:appear 1.3s both; }
-    @keyframes appear { from { opacity:0; transform:translateY(18px); } to { opacity:1;transform:translateY(0); } }
-    .moon { display:block; width:112px; height:112px; margin:0 auto 22px; filter:drop-shadow(0 0 27px rgba(224,214,255,.24)); }
-    .eyebrow { margin:0 0 12px; font:600 .72rem/1.5 system-ui,sans-serif; letter-spacing:.25em; text-transform:uppercase; color:#c0c5ef; }
-    h1 { font-size:clamp(2.45rem,8.5vw,4.25rem); font-weight:normal; letter-spacing:-.035em; line-height:1.13; margin:0 0 22px; text-wrap:balance; }
-    h1 em { font-style:italic; color:#cbb9ff; }
-    .intro { color:#eee9ff; font-size:clamp(1.09rem,3.7vw,1.28rem); line-height:1.72; margin:0 auto; max-width:480px; text-wrap:pretty; }
-    .note { margin:24px auto 0; padding:15px 21px; border:1px solid rgba(205,203,255,.24); background:rgba(236,228,255,.06); backdrop-filter:blur(8px); border-radius:18px; max-width:400px; color:var(--muted); font:400 .94rem/1.6 system-ui,sans-serif; }
-    .bunny-wrap { margin:27px auto 4px; width:100px; }
-    .bunny { width:100%; height:auto; filter:drop-shadow(0 5px 12px rgba(0,0,0,.2)); animation:float 5s ease-in-out infinite; }
-    @keyframes float { 0%,100% { transform:translateY(0) rotate(-2deg); } 50% { transform:translateY(-7px) rotate(2deg); } }
-    footer { margin-top:22px; color:#b9b7dc; font:400 .73rem/1.6 system-ui,sans-serif; letter-spacing:.1em; }
-    .heart { color:#d9bfff; }
-    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; scroll-behavior:auto!important; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d98b54">
+<meta name="description" content="Uma tarde inteira guardada para July.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>July, sob a luz mais bonita ☀</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
 </head>
 <body>
-  <div class="sky" id="sky" aria-hidden="true"></div>
-  <main>
-    <div class="content">
-      <svg class="moon" viewBox="0 0 120 120" aria-label="Lua crescente e estrelas" role="img" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="moonlight" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff4cf"/><stop offset="1" stop-color="#c5c4ff"/></linearGradient></defs>
-        <path d="M80 11a45 45 0 1 0 26 78A45 45 0 0 1 80 11Z" fill="url(#moonlight)"/>
-        <path d="m18 11 3 9 9 3-9 3-3 9-3-9-9-3 9-3zM108 27l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#ffe7a2"/>
-      </svg>
-      <p class="eyebrow">Um cantinho só seu</p>
-      <h1>Para <em>July</em>,<br>com amor <span class="heart">♡</span></h1>
-      <p class="intro">Há pessoas que parecem carregar um universo inteiro dentro de si.<br>Este cantinho está sendo preparado para celebrar o seu.</p>
-      <div class="note">Por enquanto, as estrelas estão se organizando...<br>Logo, uma surpresa vai morar aqui. ✦</div>
-      <div class="bunny-wrap" aria-hidden="true">
-        <svg class="bunny" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 125">
-          <path d="M41 67C23 41 22 7 35 7c14-1 16 25 20 46C64 17 70 5 80 11c13 8-1 40-8 57" fill="#f0ebff" stroke="#b7a7da" stroke-width="3.5" stroke-linejoin="round"/>
-          <path d="M37 17c1 14 5 24 9 35M77 21c-5 11-8 21-10 31" fill="none" stroke="#e9b6d8" stroke-width="5" stroke-linecap="round"/>
-          <ellipse cx="60" cy="83" rx="42" ry="35" fill="#f0ebff" stroke="#b7a7da" stroke-width="3.5"/>
-          <ellipse cx="44" cy="82" rx="4" ry="5" fill="#403555"/><ellipse cx="76" cy="82" rx="4" ry="5" fill="#403555"/>
-          <path d="m56 93 4 3 4-3" fill="#e9a5bf" stroke="#bd7e9c" stroke-width="1.3" stroke-linejoin="round"/>
-          <path d="M60 96v3m0 0q-4 5-8 0m8 0q4 5 8 0" fill="none" stroke="#746588" stroke-width="1.7" stroke-linecap="round"/>
-          <ellipse cx="30" cy="94" rx="7" ry="4" fill="#f7bdd6" opacity=".6"/><ellipse cx="90" cy="94" rx="7" ry="4" fill="#f7bdd6" opacity=".6"/>
-          <path d="m89 60 3-6 3 6 6 3-6 3-3 6-3-6-6-3z" fill="#ffe6a2"/>
-        </svg>
-      </div>
-      <footer>Feito com carinho, uma estrela de cada vez <span class="heart">♥</span></footer>
-    </div>
-  </main>
-  <script>
-    // Estrelas decorativas: não há dependências nem dados externos.
-    const sky = document.getElementById('sky');
-    const stars = 75;
-    const fragment = document.createDocumentFragment();
-    for (let i = 0; i < stars; i++) {
-      const star = document.createElement('span');
-      star.className = 'star' + (i % 13 === 0 ? ' big' : '');
-      star.style.left = (3 + Math.random() * 94) + '%';
-      star.style.top = (2 + Math.random() * 96) + '%';
-      star.style.setProperty('--duration', (2.5 + Math.random() * 5) + 's');
-      star.style.setProperty('--delay', (-Math.random() * 6) + 's');
-      fragment.appendChild(star);
-    }
-    sky.appendChild(fragment);
-  </script>
-</body>
-</html>
+<div class="sunwash" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+<div class="progress"><span id="progressBar"></span></div>
+<div class="intro" id="intro">
+  <div class="intro-sun"></div><p class="eyebrow">um pequeno universo particular</p>
+  <h1>July,<br><em>vem cá.</em></h1>
+  <p class="intro-copy">Guardei uma tarde inteira para você.<br>Sem pressa. Do jeitinho que eu gosto de estar contigo.</p>
+  <button class="btn btn-light" id="begin">Entrar na nossa tarde <span>↗</span></button>
+  <small>coloque os fones, se quiser ♡</small>
+</div>
+<header class="topbar">
+  <a class="wordmark" href="#top">july<span>°</span>20</a>
+  <div class="top-actions"><span class="weather">SOROCABA ↔ MANAUS</span><button id="musicToggle" class="music" aria-label="Tocar ou pausar música">♫ <span id="musicText">trilha</span></button></div>
+</header>
+<main id="top">
+<section class="hero section" id="inicio">
+ <div class="hero-copy reveal"><p class="eyebrow">25 de novembro · vinte voltas ao sol</p>
+  <h2>Tem tardes que parecem<br><em>não querer acabar.</em></h2>
+  <p>Essa é uma delas. Daquelas em que o sol entra pela janela, o tempo fica preguiçoso e tudo parece um pouco mais bonito só porque você está aqui.</p>
+  <a class="text-link" href="#primeiro-capitulo">vem descobrir ↓</a>
+ </div>
+ <div class="hero-photo reveal"><img src="../assets/images/purple.webp" alt="July com cabelo roxo e maquiagem artística"><span class="photo-note">a garota que muda de cor<br>e continua sendo meu lugar favorito.</span><span class="sun-stamp">20<br><small>♥</small></span></div>
+ <div class="hero-bottom"><span>uma história em pequenos capítulos</span><span>01 — 08</span></div>
+</section>
+
+<section class="interlude section" id="primeiro-capitulo">
+ <div class="interlude-inner reveal"><span class="eyebrow">capítulo 01 · a luz bate diferente</span><h2>Você tem um jeito<br>muito seu de <em>existir.</em></h2><p>É a mistura improvável de delicadeza com caos. De coelhinhos com terror psicológico. De uma garota que desenha mundos inteiros e ainda consegue ficar tímida quando recebe um elogio.</p><p class="handwritten">E eu gosto de cada versão.</p></div>
+ <div class="floating-doodle doodle-one">✳</div><div class="floating-doodle doodle-two">♡</div>
+</section>
+
+<section class="gallery-section section" id="cores">
+ <div class="section-head reveal"><span class="eyebrow">capítulo 02 · todas as suas versões</span><h2>Uma pessoa,<br><em>mil atmosferas.</em></h2><p>Não escolhi uma cor favorita. Seria injusto com todas as outras Julys que já apareceram por aqui.</p></div>
+ <div class="gallery reveal" id="gallery">
+  <div class="gallery-image"><img id="galleryImage" src="../assets/images/purple.webp" alt="July em uma fotografia"><span class="gallery-count" id="galleryCount">01 / 09</span><button id="prevPhoto" class="gallery-arrow prev" aria-label="Foto anterior">←</button><button id="nextPhoto" class="gallery-arrow next" aria-label="Próxima foto">→</button></div>
+  <div class="gallery-caption"><span class="eyebrow" id="photoEyebrow">UMA PALETA EM MOVIMENTO</span><h3 id="photoTitle">Roxo de outro planeta</h3><p id="photoCaption">Ela muda de cor, experimenta novos estilos e nunca deixa de ser inteiramente ela.</p></div>
+ </div>
+ <div class="thumbs" id="thumbs" aria-label="Miniaturas das fotografias"></div>
+</section>
+
+<section class="rabbit-section section">
+ <div class="rabbit-card reveal"><div><span class="eyebrow">interlúdio · pausa para carinho</span><h2>Um recado do<br><em>departamento de fofura.</em></h2><p>Foi constatado que esta coelhinha precisa receber carinho em intervalos regulares. A pesquisa foi conduzida por mim e tem 100% de parcialidade.</p><strong id="bunnyLine">Toque no coelhinho. Ele tem algo a dizer.</strong></div>
+ <button class="bunny" id="bunny" aria-label="Fazer carinho no coelhinho"><span class="ear left"></span><span class="ear right"></span><span class="bunny-face"><i class="eye e1"></i><i class="eye e2"></i><i class="cheek c1"></i><i class="cheek c2"></i><i class="nose"></i><i class="mouth"></i></span><span class="bunny-heart">♥</span></button></div>
+</section>
+
+<section class="chess-section section" id="xadrez">
+ <div class="section-head reveal"><span class="eyebrow">capítulo 03 · uma pequena missão</span><h2>Nem todo caminho<br>é uma linha reta.</h2><p>Você gosta de desafios, então deixei um aqui. O cavalo está inquieto e precisa encontrar seu lugar.</p></div>
+ <div class="chess-wrap reveal">
+  <div class="chess-instructions"><span class="eyebrow">DESAFIO Nº 01 · O CAVALO</span><h3>Um movimento,<br>uma lembrança.</h3><p>As peças brancas estão esperando você. Encontre o movimento certo para o cavalo.</p><div class="hint" id="chessHint">Dica: o cavalo anda em “L”. Ele precisa chegar à casa g5.</div><button class="text-link" id="showHint">preciso de outra pista ↗</button><div id="chessFeedback" class="feedback" aria-live="polite">Selecione o cavalo e depois a casa de destino.</div></div>
+  <div class="board-area"><div class="board" id="board" role="group" aria-label="Tabuleiro de xadrez interativo"></div><div class="board-label"><span>BRANCAS JOGAM</span><span>♘ → g5</span></div></div>
+ </div>
+ <div class="unlock" id="chessUnlock" hidden><span class="eyebrow">MOVIMENTO PERFEITO</span><h3>Você encontrou. ♡</h3><p>Tem coisas que parecem pequenas, mas abrem caminhos inteiros. Igual aquele comentário perdido sobre Vito que acabou trazendo você até mim.</p><button class="btn btn-dark" id="continueAfterChess">guardar essa lembrança ↓</button></div>
+</section>
+
+<section class="memory-section section" id="memorias">
+ <div class="section-head reveal"><span class="eyebrow">capítulo 04 · arquivos do acaso</span><h2>Algumas coisas<br>viraram <em>nossas.</em></h2><p>Toque nos cartões. Cada um abre uma pequena memória — ou uma prova de que a gente é meio besta junto.</p></div>
+ <div class="memory-grid">
+  <button class="memory-card reveal" data-memory="0"><span class="memory-icon">💬</span><small>O começo</small><strong>Um comentário sobre Vito.</strong><span class="card-open">abrir memória ↗</span></button>
+  <button class="memory-card reveal" data-memory="1"><span class="memory-icon">🎮</span><small>Competitividade duvidosa</small><strong>“Time ruim, nem disfarça.”</strong><span class="card-open">abrir memória ↗</span></button>
+  <button class="memory-card reveal" data-memory="2"><span class="memory-icon">📦</span><small>Um carinho pelo correio</small><strong>O pequeno universo de Bleach.</strong><span class="card-open">abrir memória ↗</span></button>
+  <button class="memory-card reveal" data-memory="3"><span class="memory-icon">🎭</span><small>Uma noite qualquer</small><strong>Epic Musical e nossas conversas.</strong><span class="card-open">abrir memória ↗</span></button>
+  <button class="memory-card reveal" data-memory="4"><span class="memory-icon">🧩</span><small>Lei universal</small><strong>Se tem nome, pode virar José.</strong><span class="card-open">abrir memória ↗</span></button>
+  <button class="memory-card reveal" data-memory="5"><span class="memory-icon">🔩</span><small>Assunto delicado</small><strong>O caso Dr. Stein.</strong><span class="card-open">abrir memória ↗</span></button>
+ </div>
+</section>
+
+<section class="twenty-section section" id="vinte">
+ <div class="section-head reveal"><span class="eyebrow">capítulo 05 · vinte pequenas verdades</span><h2>20 coisas que amo<br><em>em você.</em></h2><p>Não é uma lista completa. É só uma tentativa de colocar em palavras algo que nunca cabe direito nelas. Abra uma por uma.</p></div>
+ <div class="twenty-grid" id="twentyGrid"></div>
+ <p class="twenty-end reveal">E ainda assim, vinte motivos são poucos.</p>
+</section>
+
+<section class="future-section section" id="futuro">
+ <div class="future-glow"></div><div class="future-copy reveal"><span class="eyebrow">capítulo 06 · do outro lado do mapa</span><h2>Um dia, a distância<br>vai ser só <em>uma lembrança.</em></h2><p>Eu penso numa casa tranquila. Em Portugal, talvez. Em você falando besteira enquanto eu finjo que não estou rindo. Em desenhos espalhados, histórias, uma vida sem precisar contar os quilômetros.</p><p>Quero ver você ensinando, criando, estudando aquilo que ama. Quero conhecer os lugares que ainda moram na sua cabeça. E quero estar por perto quando cada sonho deixar de ser só sonho.</p><p class="handwritten">Até lá, a gente continua construindo o nosso caminho.</p></div>
+ <div class="future-photo reveal"><img src="../assets/images/makeup-art.webp" alt="Uma das criações artísticas de July"><span>o mundo ainda é seu.</span></div>
+</section>
+
+<section class="letter-section section" id="carta">
+ <div class="letter-card reveal"><span class="eyebrow">capítulo 07 · uma carta sem pressa</span><div class="letter-sun">☼</div><h2>Para minha<br><em>Coelhinha.</em></h2><p>Tem coisas que eu prefiro dizer olhando para você. Como isso ainda não é possível agora, deixei um pedaço delas aqui.</p><button class="btn btn-dark" id="openLetter">abrir carta ♡</button></div>
+</section>
+
+<section class="ending-section section" id="final">
+ <div class="ending-content reveal"><span class="eyebrow">capítulo 08 · a tarde ainda é sua</span><div class="cake" id="cake"><div class="flame"></div><div class="candle"></div><div class="cake-top"></div><div class="cake-body"></div></div><h2>Faz um pedido,<br><em>meu bem.</em></h2><p>Fecha os olhos por um instante. Pensa em algo que você deseja muito. Não precisa me contar.</p><button class="btn btn-light" id="wishBtn">apagar a velinha ✨</button><p class="wish-result" id="wishResult" hidden>Que a vida seja gentil com você. Que seus sonhos encontrem espaço para crescer. E que nunca falte motivo para sorrir — nem alguém para te lembrar do quanto você é amada. <strong>Feliz 20 anos, minha July. ♡</strong></p></div>
+</section>
+</main>
+<footer><span>july°20</span><p>feito com amor, do outro lado do mapa.</p><small>— Sam ♡</small></footer>
+
+<dialog id="memoryDialog" class="dialog"><button class="close" data-close="memoryDialog">×</button><span class="eyebrow" id="memoryLabel">MEMÓRIA</span><h2 id="memoryTitle"></h2><p id="memoryText"></p></dialog>
+<dialog id="twentyDialog" class="dialog"><button class="close" data-close="twentyDialog">×</button><span class="eyebrow" id="twentyNumber"></span><h2 id="twentyTitle"></h2><p id="twentyText"></p><button class="text-link" id="nextTwenty">próxima coisa →</button></dialog>
+<dialog id="letterDialog" class="dialog letter-dialog"><button class="close" data-close="letterDialog">×</button><article class="letter-paper"><span class="eyebrow">25 de novembro de 2026</span><h2>Minha coelhinha,</h2>
+<p>Opa, tudo bem, minha coelhinha? 💙</p>
+<p>É engraçado pensar que, mesmo tendo passado quase um ano desde que nos conhecemos, eu já consigo enxergar o quanto você pode ser importante na vida de alguém que te conhece profundamente. E hoje, mais do que nunca, quero que você também consiga enxergar essa importância e toda a beleza que carrega.</p>
+<p>Seu aniversário não é só sobre mais um ano que passou. Principalmente hoje, nos seus 20 anos, é sobre tudo que você viveu, aprendeu e tudo que ainda está por vir.</p>
+<p>Eu me sinto tão grato por ter acompanhado parte dos seus 19 anos e agora poder te ver completando 20. É uma sensação de estar vendo você crescer, sabia? Mesmo depois de tudo que já viveu, continuo vendo minha garota aprender um pouquinho mais a cada dificuldade, seja interna ou externa.</p>
+<p>Desde que te conheci, percebi o quanto você é encantadora, interessante, fiel e admirável. E não digo isso apenas romanticamente, mas pela pessoa que você é. Não é à toa que eu sempre digo que, mesmo se não tivesse rolado nada entre nós, ficaria feliz em ser seu amigo mais próximo. Mas é claro que não vou me contentar só com isso, rs.</p>
+<p>July, eu queria tanto que você enxergasse que não é alguém que traz infelicidade para os outros. Você tem uma maneira tão tranquila e carinhosa de tratar as pessoas, e isso é algo que admiro muito em você.</p>
+<p><strong>Se prioriza, meu bem.</strong> Você não precisa ser perfeita, nem estar sempre disponível ou fazer todo mundo se sentir bem o tempo inteiro. Você também pode errar, não entender alguma coisa ou ter dificuldade para lidar com seus sentimentos. E tá tudo bem.</p>
+<p class="quote">Você não precisa ser uma estrela brilhando o tempo todo para continuar sendo especial.</p>
+<p>Você é inteligente, boa, criativa, dedicada, linda (a mais linda de todas, inclusive) e, acima de tudo, uma garota muito amável. Quero que você reconheça essas qualidades em si mesma, mesmo nos dias em que as coisas não saírem como gostaria.</p>
+<p>E olha só para o seu futuro, coelhinha... Você ainda tem tantos sonhos para realizar! Sua formação, o desejo de estudar Museologia, sua arte, seu trabalho e tantos lugares que ainda quer conhecer. Não precisa ter pressa nem sentir que está atrasada. Uma entrevista que não deu certo ou um momento difícil não define aquilo que você é capaz de conquistar.</p>
+<p>Eu acredito muito em você. Acredito na professora maravilhosa que pode se tornar, na artista talentosa que já é e na mulher que continuará se descobrindo com o passar dos anos.</p>
+<p>Espero que você conquiste o emprego que deseja, estude tudo aquilo que ama, encontre novos lugares para construir boas memórias e tenha uma vida cheia de felicidade, carinho e realizações.</p>
+<p>Você merece tudo isso, bobinha.</p>
+<p class="quote"><strong>Não desista dos seus sonhos, mas também não se cobre tanto para alcançá-los. Viva, aprenda, erre, tente novamente e aproveite cada pedacinho do caminho.</strong></p>
+<p>Você tem muita coisa bonita pela frente, minha princesa. E espero que este novo ano da sua vida te faça perceber cada vez mais o quanto você é especial.</p>
+<p>Eu te amo muito.</p><p><strong>Feliz aniversário, meu neném! 💙💙</strong></p><p class="signature">Com amor,<br><strong>Sam ♡</strong></p></article></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<audio id="soundtrack" preload="none" loop><source src="assets/audio/domingas.mp3" type="audio/mpeg"></audio>
+</body></html>

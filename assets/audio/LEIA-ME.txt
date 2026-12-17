@@ -1,0 +1,9 @@
+TRILHA SONORA OPCIONAL
+
+A V2 está preparada para carregar:
+assets/audio/domingas.mp3
+
+O arquivo não está incluído no pacote. Adicione apenas uma gravação que você tenha
+direito de distribuir/publicar. O site funciona normalmente sem áudio.
+
+A reprodução começa após o primeiro toque em “Entrar na nossa tarde”.
