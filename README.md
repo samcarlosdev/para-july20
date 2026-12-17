@@ -1,26 +1,52 @@
-# July — V2
+# July 20 — V2 revisada e homologação técnica
 
-Esta é a nova experiência, construída em uma pasta separada para não substituir a V1.
+Pacote preparado para publicação na **raiz** do repositório `samcarlosdev/para-july20`.
 
-## Instalação no repositório atual
+## Estrutura
 
-1. Copie a pasta `v2` para a raiz do repositório `july20`.
-2. Mantenha a pasta `assets/images` existente na raiz: a V2 reutiliza fotos da V1 por caminhos relativos (`../assets/images/...`).
-3. Coloque o arquivo da música em `v2/assets/audio/domingas.mp3`.
-4. Abra `v2/index.html` para testar localmente.
-5. Quando estiver pronta, configure a página inicial para apontar à V2 ou copie os arquivos de `v2/` para a raiz depois de fazer backup da V1.
+- `index.html` — experiência principal e carta.
+- `style.css` — identidade visual e responsividade.
+- `app.js` — galeria, coelhinho, desafio de xadrez, memórias, 20 motivos, diálogos, vela e música.
+- `assets/images/` — 19 imagens da versão anterior + 21 fotografias adicionais do ZIP enviado em 17/12.
+- `assets/audio/domingas.mp3` — trilha escolhida para a experiência.
 
-**Importante:** o conector do GitHub permitiu leitura, mas recusou gravações no repositório. Portanto, esta entrega é um pacote para você publicar; nenhum arquivo da V1 foi alterado remotamente.
+## Publicação
 
-## Música
+1. Abra `samcarlosdev/para-july20`, branch `master`.
+2. Extraia este ZIP.
+3. Envie o conteúdo extraído diretamente para a raiz do repositório, substituindo os arquivos correspondentes.
+4. Inclua as pastas `assets/images/` e `assets/audio/` completas.
+5. Faça o commit e aguarde a atualização do GitHub Pages.
 
-O arquivo esperado é `v2/assets/audio/domingas.mp3`. A reprodução é iniciada no clique do botão de abertura, por compatibilidade com navegadores móveis. O botão no topo permite pausar/retomar.
+Não crie uma pasta extra `v2/`. O endereço público permanece:
+https://samcarlosdev.github.io/para-july20/
 
-Use apenas um arquivo que você tenha autorização para disponibilizar. Um site público do GitHub Pages permite que visitantes acessem os arquivos publicados.
+## Revisão desta edição
 
-## Fotos
+- Corrigidos os caminhos das imagens para a estrutura publicada na raiz.
+- Galeria ampliada de 19 para 40 fotografias: 19 imagens anteriores + 21 fotos novas.
+- Contador, miniaturas, navegação e textos alternativos atualizados para 19 imagens.
+- Corrigida a visibilidade dos 20 cartões criados dinamicamente.
+- Ajustado o texto de erro da música para não afirmar que o arquivo está ausente quando a reprodução é bloqueada pelo navegador.
+- Protegido o cálculo da barra de progresso quando não há rolagem.
+- Revisados os textos de abertura, capítulos, memórias e 20 motivos para ficarem mais próximos do tom informal e carinhoso do Sam.
+- A carta original de 25/11/2026 foi preservada sem reescrita.
 
-A galeria referencia imagens já existentes na V1:
-`../assets/images/purple.webp`, `red.webp`, `teal.webp`, `blue.webp`, `violet.webp`, `green-dark.webp` e `makeup-art.webp`.
+## Validação executada
 
-Não remova nem renomeie esses arquivos sem atualizar os caminhos.
+- Sintaxe JavaScript verificada com `node --check`.
+- As 40 imagens referenciadas pela galeria foram conferidas e decodificadas.
+- Arquivo MP3 presente e assinatura ID3 reconhecida.
+- Caminhos antigos `../assets/images/` eliminados.
+- Correção dos 20 cartões dinâmicos confirmada por inspeção do código.
+
+O teste de navegador automatizado foi tentado, mas o ambiente de execução bloqueou a navegação local (`ERR_BLOCKED_BY_ADMINISTRATOR`). Portanto, ainda é necessário conferir a experiência visual e as interações no navegador depois da publicação no GitHub Pages.
+
+
+Atualização de 17/12/2026: galeria ampliada para 40 fotos. Foram adicionadas 21 imagens individuais do arquivo enviado; um print de rede social foi excluído por não ser uma foto original.
+
+
+## Auditoria complementar de 17/12/2026
+
+- Corrigida uma vírgula ausente entre duas entradas consecutivas do array da galeria, que causava erro em tempo de execução ao inicializar as miniaturas.
+- Conferida a correspondência entre as 40 entradas da galeria e os 40 arquivos WebP.
