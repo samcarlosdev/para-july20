@@ -25,7 +25,7 @@ https://samcarlosdev.github.io/para-july20/
 
 - Corrigidos os caminhos das imagens para a estrutura publicada na raiz.
 - Galeria ampliada de 19 para 40 fotografias: 19 imagens anteriores + 21 fotos novas.
-- Contador, miniaturas, navegação e textos alternativos atualizados para 19 imagens.
+- Contador, miniaturas, navegação e textos alternativos atualizados para 40 imagens.
 - Corrigida a visibilidade dos 20 cartões criados dinamicamente.
 - Ajustado o texto de erro da música para não afirmar que o arquivo está ausente quando a reprodução é bloqueada pelo navegador.
 - Protegido o cálculo da barra de progresso quando não há rolagem.
